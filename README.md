@@ -206,7 +206,7 @@ git clone https://github.com/yerondereje432/pentrax.git
 cd yerscan
 
 # Make launcher executable
-chmod +x run_server.py pentrax.py yerscan.py
+chmod +x run_server.py pentrax.py pentrax_compat.py
 ```
 
 ---

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Compatibility shim redirecting to pentrax.py.
+"""Compatibility entry point that delegates to pentrax.py.
 
-Preserves backward compatibility for CLI commands and integrations
-while PENTRAX v8.0 serves as the primary offensive security engine.
+Preserves compatibility for existing integrations while pentrax.py
+serves as the primary command-line entry point.
 """
 
 import sys

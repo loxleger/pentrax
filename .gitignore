@@ -60,6 +60,7 @@ reports/*
 
 # CLI generated scan exports (all formats)
 pentrax_*
+!pentrax_compat.py
 yerscan_*
 scan_*
 real_scan.*
