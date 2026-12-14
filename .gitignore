@@ -1,0 +1,148 @@
+# ==========================================
+# Python Bytecode, Builds & Package Artifacts
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.manifest
+*.spec
+
+# ==========================================
+# Virtual Environments
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+ENV*/
+
+# ==========================================
+# Testing, Coverage & Static Analysis Cache
+# ==========================================
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+nosetests.xml
+htmlcov/
+.cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+# ==========================================
+# PENTRAX Scan Outputs, Artifacts & Reports
+# ==========================================
+scans/*
+!scans/.gitkeep
+data/*
+!data/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# CLI generated scan exports (all formats)
+pentrax_*
+yerscan_*
+scan_*
+real_scan.*
+test.csv
+test.html
+test.json
+test_*.json
+test_*.csv
+test_*.html
+out.txt
+err.txt
+*.out
+*.err
+*.dump
+*.pcap
+*.pcapng
+*.cap
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.pid
+scratch/
+tmp/
+temp/
+it
+
+# Checkpoints and Resume State
+*.checkpoint
+*.chk
+*checkpoint*.json
+
+# ==========================================
+# Databases & Local SQLite State
+# ==========================================
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# Secrets, Environment & Cryptographic Keys
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+*.cer
+*.csr
+*.ca-bundle
+id_rsa*
+id_ed25519*
+*token*.txt
+secrets/
+
+# ==========================================
+# IDEs & Code Editor Configurations
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+.zed/
+
+# ==========================================
+# Operating System Artifacts
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*.directory
