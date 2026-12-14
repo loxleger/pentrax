@@ -23,25 +23,39 @@
 ---
 
 ## 📑 Table of Contents
-1. [Purpose of the Project](#-purpose-of-the-project)
-2. [How the Project Works](#-how-the-project-works)
-   - [System Architecture](#system-architecture)
-   - [Execution Lifecycle & Scanning Phases](#execution-lifecycle--scanning-phases)
-   - [Core Technical Innovations](#core-technical-innovations)
-3. [How Hackers & Penetration Testers Use It](#-how-hackers--penetration-testers-use-it)
-   - [Reconnaissance & Asset Discovery](#1-reconnaissance--perimeter-mapping)
-   - [Firewall & IDS Evasion Tactics](#2-firewall--ids-evasion-tactics)
-   - [Web Application Exploitation & DAST Fuzzing](#3-web-application-dast--secret-discovery)
-   - [Cryptographic Weakness Identification](#4-cryptographic-weakness-identification)
-   - [MITRE ATT&CK Threat Path Simulation](#5-mitre-attck-threat-actor-attribution)
-   - [Executive Remediation & SLA Governance](#6-executive-remediation--sla-governance)
-4. [Quick Start & Setup](#-quick-start--setup)
-   - [Web Console Operations](#web-console-operations-recommended)
-   - [Command-Line Interface (CLI)](#cli-operations)
-5. [Privilege Modes: Unprivileged vs. Root](#-privilege-modes-unprivileged-vs-root)
-6. [CLI Command Reference & Presets](#-cli-command-reference--presets)
-7. [Verification & Test Suite](#-verification--test-suite)
-8. [Ethical Rules of Engagement & Disclaimer](#-ethical-rules-of-engagement--legal-disclaimer)
+- [⬡ PENTRAX v10.0](#-pentrax-v100)
+    - [**ENTERPRISE WEB VULNERABILITY ASSESSMENT \& OFFENSIVE AUDIT PLATFORM**](#enterprise-web-vulnerability-assessment--offensive-audit-platform)
+  - [📑 Table of Contents](#-table-of-contents)
+  - [🎯 Purpose of the Project](#-purpose-of-the-project)
+  - [⚙️ How the Project Works](#️-how-the-project-works)
+    - [System Architecture](#system-architecture)
+    - [Execution Lifecycle \& Scanning Phases](#execution-lifecycle--scanning-phases)
+  - [🥷 How Hackers \& Penetration Testers Use It](#-how-hackers--penetration-testers-use-it)
+    - [1. Reconnaissance \& Perimeter Mapping](#1-reconnaissance--perimeter-mapping)
+    - [2. Firewall \& IDS Evasion Tactics](#2-firewall--ids-evasion-tactics)
+    - [3. Web Application DAST \& Secret Discovery](#3-web-application-dast--secret-discovery)
+    - [4. Cryptographic Weakness Identification](#4-cryptographic-weakness-identification)
+    - [5. MITRE ATT\&CK Threat Actor Attribution](#5-mitre-attck-threat-actor-attribution)
+    - [6. Executive Remediation \& SLA Governance](#6-executive-remediation--sla-governance)
+  - [🚀 Quick Start \& Setup](#-quick-start--setup)
+    - [Prerequisites](#prerequisites)
+    - [Web Console Operations (Recommended)](#web-console-operations-recommended)
+    - [CLI Operations](#cli-operations)
+  - [🔒 Privilege Modes: Unprivileged vs. Root](#-privilege-modes-unprivileged-vs-root)
+  - [📖 CLI Command Reference \& Presets](#-cli-command-reference--presets)
+    - [1. 🎯 Target \& Scope Specification](#1--target--scope-specification)
+    - [2. ⚡ Attack Profiles \& Presets](#2--attack-profiles--presets)
+    - [3. 📡 Ports \& Protocols](#3--ports--protocols)
+    - [4. 🕵️ Probe Techniques (Raw Sockets)](#4-️-probe-techniques-raw-sockets)
+    - [5. 🌐 Web DAST, Crawler \& Active Fuzzing](#5--web-dast-crawler--active-fuzzing)
+    - [6. 🛡️ Evasion \& IDS/Firewall Bypass](#6-️-evasion--idsfirewall-bypass)
+    - [7. ⏱️ Timing \& Performance Templates](#7-️-timing--performance-templates)
+    - [8. 📊 Evidence, Reporting \& Notifications](#8--evidence-reporting--notifications)
+    - [9. ⚙️ Workflows \& Extensions](#9-️-workflows--extensions)
+    - [10. ⚖️ Compliance \& Governance](#10-️-compliance--governance)
+    - [⚔️ Red Team Tactical Operational Examples](#️-red-team-tactical-operational-examples)
+  - [🧪 Verification \& Test Suite](#-verification--test-suite)
+  - [⚖️ Ethical Rules of Engagement \& Legal Disclaimer](#️-ethical-rules-of-engagement--legal-disclaimer)
 
 ---
 
@@ -459,19 +473,7 @@ OK (skipped=4)
 
 ---
 
-## 👥 Project Team & Authors (INSA Cyber Talent Center)
 
-This project is developed as a Capstone Final Year Project by the Cybersecurity Engineering Team at the **Information Network Security Administration (INSA) – Cyber Talent Center (CTC)**:
-
-| Name | Student ID | Specialization / Role |
-| :--- | :--- | :--- |
-| **Yohannes Garomsa** | `CTC-1368-26` | Core Architecture & Network Reconnaissance |
-| **Yeron Dereje** | `CTC-1355-26` | Project Lead & Full-Stack Security Engineering |
-| **Leyou Tesfahun** | `CTC-1975-26` | Web DAST Engine & Parameter Fuzzing Oracles |
-| **Idris Elmi** | `CTC-424-26` | Threat Intelligence, CVE Feeds & TLS Auditing |
-| **Cipara Yohannes** | `CTC-7659-26` | Declarative YAML Templates & Verification Suite |
-
----
 
 <div align="center">
   <sub>PENTRAX v10.0 • Developed at INSA Cyber Talent Center (CTC) • MIT License</sub>
